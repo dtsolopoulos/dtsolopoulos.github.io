@@ -2,10 +2,84 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Data Dashboards Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Inter', Arial, sans-serif;
+      background: #f4f6f5;
+      color: #2b3330;
+      line-height: 1.6;
+    }
+    header {
+      background: #343a3d;
+      color: #fff;
+      text-align: center;
+      padding: 56px 20px;
+      border-bottom: 6px solid #2f7050;
+    }
+    header h1 { margin: 0 0 8px; font-size: 2.2rem; }
+    header p { margin: 0; color: #b9c7c0; font-size: 1.1rem; }
+    main { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    }
+    .card h2 { margin: 0 0 8px; color: #2f7050; }
+    .card p { margin: 0 0 20px; }
+    .tag {
+      display: inline-block;
+      background: #e3efe8;
+      color: #2f7050;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+    .dashboard iframe {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1024 / 612;
+      border: 0;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #6b7772;
+      font-size: 0.9rem;
+    }
+    footer a { color: #2f7050; text-decoration: none; font-weight: 600; }
+  </style>
 </head>
 <body>
-  <h1>Hello, this is my portfolio</h1>
-  <iframe title="Data Science Job Salaries1" width="1024" height="612" src="https://app.powerbi.com/view?r=eyJrIjoiMDk5ODQwNTQtMTNiNS00ODMzLWFkNmItOWU5ZDRmNmU1NGEzIiwidCI6IjBkZmQwNWIzLTdlYjEtNDAyZi1iYzM4LWJkZDU2NmQ3OGExMSIsImMiOjh9" frameborder="0" allowFullScreen="true"></iframe>
+
+  <header>
+    <h1>Your Name</h1>
+    <p>Data Dashboards &amp; Analytics Portfolio</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <span class="tag">Power BI</span>
+      <h2>Data Science Job Salaries</h2>
+      <p>Interactive dashboard analyzing salaries by job category, experience level, work model and country. Data source: add the dataset name here.</p>
+      <div class="dashboard">
+        <iframe title="Data Science Job Salaries1" width="1024" height="612" src="https://app.powerbi.com/view?r=eyJrIjoiMDk5ODQwNTQtMTNiNS00ODMzLWFkNmItOWU5ZDRmNmU1NGEzIiwidCI6IjBkZmQwNWIzLTdlYjEtNDAyZi1iYzM4LWJkZDU2NmQ3OGExMSIsImMiOjh9" frameborder="0" allowFullScreen="true"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="https://www.linkedin.com/in/your-profile">LinkedIn</a>
+  </footer>
+
 </body>
 </html>

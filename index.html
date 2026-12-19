@@ -37,7 +37,7 @@
 <body>
   <canvas id="cv" aria-hidden="true"></canvas>
   <header><span>Dimitris Tsolopoulos</span><a class="link" href="www.linkedin.com/in/dtsolopoulos">LinkedIn</a></header>
-  <section class="intro"><h1>Digital Marketing and Data Analytics</h1><div class="cue"></div></section>
+  <section class="intro"><h1 style="text-align: center;">Digital Marketing and Data Analytics</h1><div class="cue"></div></section>
   <section class="stage" id="stage"></section>
   <main id="work"></main>
 
@@ -53,7 +53,7 @@
   const $ = s => document.querySelector(s);
   $('#work').innerHTML = P.map(p =>
     `<article class="proj" id="${p.id}"><div class="row"><h2>${p.title}</h2><span>${p.type}</span></div>${p.note ? '<p>' + p.note + '</p>' : ''}<div class="frame"><iframe src="${p.src}" title="${p.title}" loading="lazy" allowfullscreen></iframe></div></article>`
-  ).join('') + '<article class="proj"><div class="row"><h2>More projects coming soon</h2><span>In progress</span></div></article>';
+  ).join('') + '<article class="proj"><div class="row"><h2>More Projects Coming Soon</h2><span>In Progress</span></div></article>';
 
   /* ---------- Drive through data: a road, streaming numbers and words, ending at a line chart that stays ---------- */
   (async () => {
